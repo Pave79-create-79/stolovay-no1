@@ -306,9 +306,28 @@ footer{border-top:2px solid #c5aa78}
  .hero-inner .winter-snowflakes span:nth-child(1){top:9%;left:86%;font-size:24px}
 }
 
+
+/* Winter snow: lightweight compositor animations, no JavaScript and no blocked clicks. */
+.falling-snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:12;user-select:none;contain:layout paint;isolation:isolate}
+.falling-snow .snowflake{position:absolute;left:var(--x);top:-12vh;display:block;font-family:"Segoe UI Symbol",Georgia,serif;font-size:var(--size);font-style:normal;line-height:1;color:#a6c3c4;text-shadow:0 0 2px rgba(255,255,255,.9),0 1px 4px rgba(33,74,57,.28);white-space:nowrap;will-change:transform,opacity;animation:gentle-snowfall var(--time) linear var(--delay) infinite}
+@keyframes gentle-snowfall{
+  0%{transform:translate3d(0,-8vh,0) rotate(0deg);opacity:0}
+  11%{opacity:var(--alpha)}
+  86%{opacity:var(--alpha)}
+  100%{transform:translate3d(var(--drift),116vh,0) rotate(135deg);opacity:0}
+}
+/* Fewer flakes and slower animations on narrow screens. */
+@media(max-width:640px){
+ .falling-snow .snowflake:nth-child(n+11){display:none}
+ .falling-snow .snowflake{animation-duration:calc(var(--time) * 1.15);font-size:clamp(11px,var(--size),21px);text-shadow:0 0 2px #fff}
+}
+/* Respect visitors who disable motion. */
+@media(prefers-reduced-motion:reduce){.falling-snow{display:none!important}}
+
 </style>
 </head>
 <body>
+<div class="falling-snow" aria-hidden="true"><span class="snowflake" style="--x:3%;--size:19px;--time:16s;--delay:-8s;--drift:95px;--alpha:0.6">❄</span><span class="snowflake" style="--x:11%;--size:26px;--time:20s;--delay:-15s;--drift:-70px;--alpha:0.52">❅</span><span class="snowflake" style="--x:19%;--size:15px;--time:14s;--delay:-4s;--drift:55px;--alpha:0.72">❆</span><span class="snowflake" style="--x:26%;--size:23px;--time:23s;--delay:-18s;--drift:125px;--alpha:0.48">❄</span><span class="snowflake" style="--x:34%;--size:17px;--time:19s;--delay:-1s;--drift:-115px;--alpha:0.68">❅</span><span class="snowflake" style="--x:42%;--size:28px;--time:26s;--delay:-12s;--drift:68px;--alpha:0.45">❄</span><span class="snowflake" style="--x:49%;--size:16px;--time:17s;--delay:-6s;--drift:98px;--alpha:0.63">❆</span><span class="snowflake" style="--x:56%;--size:23px;--time:22s;--delay:-20s;--drift:-100px;--alpha:0.54">❄</span><span class="snowflake" style="--x:63%;--size:20px;--time:18s;--delay:-11s;--drift:112px;--alpha:0.61">❅</span><span class="snowflake" style="--x:70%;--size:16px;--time:24s;--delay:-7s;--drift:-75px;--alpha:0.73">❄</span><span class="snowflake" style="--x:77%;--size:27px;--time:21s;--delay:-17s;--drift:78px;--alpha:0.48">❆</span><span class="snowflake" style="--x:84%;--size:17px;--time:16s;--delay:-5s;--drift:-115px;--alpha:0.65">❄</span><span class="snowflake" style="--x:91%;--size:24px;--time:25s;--delay:-22s;--drift:110px;--alpha:0.52">❅</span><span class="snowflake" style="--x:97%;--size:19px;--time:18s;--delay:-9s;--drift:-85px;--alpha:0.72">❄</span><span class="snowflake" style="--x:15%;--size:14px;--time:29s;--delay:-23s;--drift:130px;--alpha:0.52">❅</span><span class="snowflake" style="--x:38%;--size:21px;--time:30s;--delay:-16s;--drift:-130px;--alpha:0.43">❆</span><span class="snowflake" style="--x:61%;--size:13px;--time:15s;--delay:-12s;--drift:45px;--alpha:0.76">❄</span><span class="snowflake" style="--x:88%;--size:15px;--time:28s;--delay:-4s;--drift:-65px;--alpha:0.56">❅</span></div>
 <div class="winter-strip" aria-hidden="true"><span>✦</span> Зимний уют · Столовая №1 <span>❄</span></div>
 <header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">№1</span>Столовая №1</a><nav aria-label="Навигация"><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a></nav><details class="mobile-menu"><summary aria-label="Открыть навигацию сайта">☰ Меню</summary><div class="mobile-menu-panel" role="navigation" aria-label="Мобильное меню"><a href="index.html">Главная</a><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a><a href="privacy.html" aria-current="page">Политика конфиденциальности</a></div></details><a class="btn" href="index.html">На главную</a></div></header>
 <main class="wrap"><div class="legal-wrap"><a class="legal-back" href="index.html">← Вернуться на сайт</a><div class="legal-header"><div class="winter-snowflakes" aria-hidden="true"><span>❄</span><span>❆</span><span>❅</span><span>✧</span><span>❄</span></div><svg class="winter-pine" viewBox="0 0 190 120" aria-hidden="true" focusable="false"><path d="M10 12Q58 47 176 98" fill="none" stroke="#c6a47b" stroke-width="3" stroke-linecap="round"/><g stroke="#bfd3be" stroke-width="3" stroke-linecap="round"><path d="M42 34L22 15M42 34L26 48M63 47L47 20M63 47L51 70M84 60L69 31M84 60L81 84M106 70L99 41M106 70L111 95M130 80L128 56M130 80L143 102M150 87L151 67M150 87L169 106"/></g><g fill="#cc6a55"><circle cx="64" cy="48" r="5"/><circle cx="72" cy="43" r="5"/><circle cx="69" cy="55" r="4"/></g><g fill="#ead7ad"><circle cx="134" cy="79" r="4"/><circle cx="140" cy="87" r="3"/></g></svg><span class="eyebrow" style="color:#f5d6a8">Документы сайта · Зимняя версия</span><h1 style="color:#fffaf0; text-shadow:0 2px 6px rgba(0,0,0,.16)">Политика конфиденциальности</h1><div class="winter-feature" aria-label="Зимнее оформление страницы">❄ &nbsp; Зимнее оформление &nbsp; ❄</div><p style="color:#eaf1e7;opacity:1">Информация об обработке персональных данных и использовании файлов cookies на сайте столовой №1 в Новомосковске.</p></div>
