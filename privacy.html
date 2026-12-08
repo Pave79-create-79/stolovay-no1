@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Политика конфиденциальности — Столовая №1, Новомосковск</title>
 <meta name="description" content="Информация об обработке персональных данных и использовании файлов cookies на сайте столовой №1 в Новомосковске.">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#234734">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#204732">
+<meta name="color-scheme" content="light">
 <style>/* Столовая №1 — тёплый, спокойный дизайн для общепита */
 :root{--paper:#fbf8f1;--cream:#f2eadc;--pale:#e6e9db;--white:#fffefa;--ink:#1d3029;--green:#234734;--deep:#193b2c;--muted:#687169;--line:#e6dfd0;--accent:#bb613f;--accent-dark:#99472c;--shadow:0 20px 55px rgba(48,50,31,.08)}
 *,*::before,*::after{box-sizing:border-box}
@@ -62,10 +63,97 @@ dialog{max-width:620px;width:calc(100% - 30px);max-height:86vh;overflow:auto;bac
 @media(max-width:760px){.wrap{width:calc(100% - 28px)}.nav{min-height:72px;gap:12px}.nav nav{display:flex;gap:12px}.nav nav a{font-size:11px}.brand{font-size:18px;gap:8px}.mark{width:39px;height:39px;border-radius:11px;font-size:15px}.nav>.btn{font-size:11px;min-height:39px;padding:9px 10px}.hero{padding:14px 0 18px}.hero-inner{grid-template-columns:1fr}.hero-copy{padding:37px 28px 41px}.hero h1{font-size:clamp(50px,11vw,74px)}.hero-art{min-height:310px}.facts{margin-bottom:59px}.fact{padding:17px 12px}.fact b{font-size:12px}.fact span{font-size:10px}.section-head{flex-direction:column;align-items:start;gap:12px}.section-head p{font-size:13px}.menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.dish-art{height:135px}.dish-art svg{max-height:135px}.dish-copy{padding:15px}.dish-copy h3{font-size:17px}.dish-copy p{font-size:12px}.photo-section{margin-top:62px;padding:25px;align-items:start;flex-direction:column}.contacts{margin:62px 0}.contact-card{padding:27px;gap:24px;grid-template-columns:1fr}.contact-side{padding:22px}.cookie{flex-direction:column;align-items:stretch;gap:12px}.cookie-actions{flex-wrap:wrap;flex-shrink:1}.cookie-actions .btn{flex:1}.legal-wrap{margin-bottom:55px}.legal-header{padding:30px 26px}.legal-article{padding:26px 23px}}
 @media(max-width:520px){.nav nav{display:none}.hero-art{min-height:250px}.hero h1{font-size:52px}.facts{grid-template-columns:1fr}.fact{padding:15px 20px}.fact+.fact{border-left:0;border-top:1px solid var(--line)}.menu-grid{grid-template-columns:1fr}.dish-art{height:190px}.dish-art svg{max-height:190px}.dish-copy{padding:20px}.dish-copy h3{font-size:21px}.hero-copy p{font-size:14px}.photo-section h2{font-size:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+
+/* Сезонное оформление и адаптация для смартфонов */
+:root{--accent:#a94435;--accent-dark:#8c302c;--green:#204732;--deep:#132f25;--paper:#fbf9f2}
+body{overflow-x:clip}
+.winter-strip{background:linear-gradient(95deg,#163d2d 0%,#2f5940 45%,#76372f 100%);color:#fff3dc;text-align:center;padding:9px 14px;font-size:12px;font-weight:750;letter-spacing:.07em}
+.winter-strip span{color:#eacb8d;padding:0 15px}
+.top{border-bottom:2px solid #d5bc87}
+.mark{position:relative;background:linear-gradient(145deg,#244f36,#163d2c);box-shadow:0 0 0 2px #e6d5aa}
+.mark::after{content:"✦";position:absolute;right:-7px;top:-9px;color:#b74a3e;font-size:18px;text-shadow:0 2px 3px #fff}
+.hero-inner{position:relative;background:radial-gradient(circle at 8% 13%,#fffdfa 0,#f6efdf 35%,#e9ecdf 100%);border:1px solid #d8c29a}
+.hero-inner::after{content:"❄";position:absolute;top:17px;right:19px;color:#fff8e6;font-size:43px;line-height:1;text-shadow:0 2px 8px #2c463d55;pointer-events:none;z-index:2}
+.hero-copy::after{content:"✧ ❄ ✧";position:absolute;right:30px;bottom:15px;font-size:18px;letter-spacing:13px;color:#bd9174;opacity:.7;pointer-events:none}
+.hero-art{background:linear-gradient(145deg,#c4d2c6,#e1dcc5)}
+.hero-art::before{content:"❄  ✧  ❄";position:absolute;top:15px;left:20px;z-index:2;color:#fffefa;font-size:18px;letter-spacing:8px;text-shadow:0 1px 5px #25463885;pointer-events:none}
+.winter-tag{display:inline-flex;align-items:center;margin-top:18px;gap:7px;padding:8px 13px;border-radius:99px;background:#fff9e9;border:1px solid #dac08b;color:#884d37;font-size:11px;font-weight:800;letter-spacing:.04em}
+.btn{border-radius:12px}
+.btn:hover{background:#38684c}
+.facts{border-top:3px solid #b98e54}
+.dish{border-color:#e3ddcf}
+.dish:hover{border-color:#cdbb94}
+.price{color:#a34838}
+.contact-card{background:linear-gradient(125deg,#183d2d,#28593b 68%,#5a4430)}
+.photo-section{background:linear-gradient(115deg,#edf0e7,#f4e9d8)}
+.legal-header{background:linear-gradient(120deg,#183b2c,#315a3c 75%,#634533)}
+.mobile-menu{display:none;position:relative;z-index:20;margin-left:auto}
+.mobile-menu summary{list-style:none;display:flex;align-items:center;justify-content:center;min-height:44px;gap:7px;padding:0 14px;border:1px solid #d0c8b7;border-radius:12px;color:#234734;background:#fffdf8;font-size:14px;font-weight:800;cursor:pointer}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.mobile-menu[open] summary{background:#ecf0e7}
+.mobile-menu-panel{position:absolute;top:calc(100% + 10px);right:0;width:min(280px,calc(100vw - 28px));padding:9px;border:1px solid #ded5c4;border-radius:16px;background:#fffefa;box-shadow:0 16px 35px #0e2d2450;display:grid;gap:3px}
+.mobile-menu-panel a{display:block;padding:13px 15px;border-radius:9px;text-decoration:none;font-size:15px;font-weight:700}
+.mobile-menu-panel a:hover,.mobile-menu-panel a:focus-visible{background:#eff3ea}
+@media(max-width:760px){
+  .wrap{width:min(100% - 28px,620px)}
+  .nav{min-height:68px;gap:10px}
+  .nav>nav{display:none}
+  .nav>.btn{display:none}
+  .mobile-menu{display:block}
+  .hero-inner{border-radius:20px}
+  .hero-copy{padding:34px 25px 42px}
+  .hero h1{font-size:clamp(40px,9vw,66px);overflow-wrap:break-word}
+  .hero-copy p{font-size:15px;line-height:1.6}
+  .hero-art{min-height:235px}
+  .actions .btn{flex:1 1 155px;min-height:48px}
+  .filters{display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;gap:8px;padding:2px 0 12px;scrollbar-width:thin}
+  .filter{flex:0 0 auto;min-height:43px;white-space:nowrap}
+  .search{width:100%;min-height:48px;font-size:16px}
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .dish-art{height:130px}
+  .dish-art svg{max-height:130px}
+  .dish-copy{padding:14px}
+  .dish-copy h3{font-size:17px}
+  .dish-copy p{font-size:12px;min-height:0}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fact{padding:16px 10px}
+  .fact b{font-size:12px}
+  .fact span{font-size:11px}
+  .section-head h2{font-size:clamp(34px,8vw,48px)}
+  .photo-section .btn,.contact-side .btn{width:100%}
+  .contact-card{grid-template-columns:1fr}
+  .foot{flex-direction:column;align-items:flex-start}
+  .cookie{max-height:min(65vh,440px);overflow-y:auto;bottom:max(10px,env(safe-area-inset-bottom));padding:16px}
+  .cookie-actions{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:8px}
+  .cookie-actions .btn{min-width:0;white-space:normal;min-height:45px;padding:10px}
+  .legal-header,.legal-article{padding:25px 20px}
+  .legal-article{overflow-wrap:anywhere}
+}
+@media(max-width:420px){
+  .winter-strip{font-size:10px;padding:9px 6px}
+  .winter-strip span{padding:0 6px}
+  .brand{font-size:17px;gap:8px}
+  .mark{width:38px;height:38px}
+  .hero h1{font-size:clamp(39px,10vw,49px)}
+  .hero-copy{padding:29px 21px 38px}
+  .hero-art{min-height:210px}
+  .facts{grid-template-columns:1fr}
+  .fact{padding:12px 17px}
+  .fact+.fact{border-left:0;border-top:1px solid var(--line)}
+  .dish-art{height:115px}
+  .dish-art svg{max-height:115px}
+  .dish-copy{padding:11px}
+  .dish-copy h3{font-size:15px}
+}
+@media(max-width:340px){.menu-grid{grid-template-columns:1fr}.dish-art{height:170px}.dish-art svg{max-height:170px}}
+@media(prefers-reduced-motion:reduce){.dish,.btn,.dish-art svg{transition:none!important}}
+
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">№1</span>Столовая №1</a><nav aria-label="Навигация"><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a></nav><a class="btn" href="index.html">На главную</a></div></header>
+<div class="winter-strip" aria-hidden="true"><span>✦</span> Зимний уют · Столовая №1 <span>❄</span></div>
+<header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">№1</span>Столовая №1</a><nav aria-label="Навигация"><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a></nav><details class="mobile-menu"><summary aria-label="Открыть навигацию сайта">☰ Меню</summary><div class="mobile-menu-panel" role="navigation" aria-label="Мобильное меню"><a href="index.html">Главная</a><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a><a href="privacy.html" aria-current="page">Политика конфиденциальности</a></div></details><a class="btn" href="index.html">На главную</a></div></header>
 <main class="wrap"><div class="legal-wrap"><a class="legal-back" href="index.html">← Вернуться на сайт</a><div class="legal-header"><span class="eyebrow">Документы сайта</span><h1>Политика конфиденциальности</h1><p>Информация об обработке персональных данных и использовании файлов cookies на сайте столовой №1 в Новомосковске.</p></div>
 <article class="legal-article">
 <div class="legal-warning"><strong>Демонстрационная редакция.</strong> Перед публикацией владелец сайта должен указать сведения об операторе, проверить используемый хостинг, фактическую обработку данных и утвердить текст политики. Поля в квадратных скобках не должны оставаться на опубликованном сайте.</div>
