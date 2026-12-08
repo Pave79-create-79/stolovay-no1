@@ -273,12 +273,45 @@ footer{border-top:2px solid #c5aa78}
   .legal-header .winter-pine{right:-30px;top:8px;width:140px;opacity:.25}
 }
 
+
+/* High visibility winter decorations for both desktop and mobile */
+.winter-snowflakes{position:absolute!important;inset:0;z-index:0!important;overflow:hidden;pointer-events:none}
+.winter-snowflakes span{position:absolute!important;color:#f6faf3!important;font-family:Georgia,"Segoe UI Symbol",serif!important;line-height:1!important;filter:drop-shadow(0 3px 4px rgba(8,38,27,.22));pointer-events:none}
+.winter-snowflakes span:nth-child(1){top:9%;right:9%;font-size:57px;opacity:.82}
+.winter-snowflakes span:nth-child(2){top:47%;right:3%;font-size:29px;opacity:.72}
+.winter-snowflakes span:nth-child(3){bottom:9%;right:18%;font-size:39px;opacity:.68}
+.winter-snowflakes span:nth-child(4){top:13%;right:37%;font-size:20px;opacity:.66}
+.winter-snowflakes span:nth-child(5){bottom:11%;right:6%;font-size:16px;opacity:.63}
+.legal-header{isolation:isolate}
+.legal-header .winter-snowflakes{z-index:0!important}
+.legal-header h1{color:#fffaf0!important;text-shadow:0 2px 6px rgba(0,0,0,.14)}
+.legal-header p{color:#ecf4eb!important;opacity:1!important}
+.legal-header .eyebrow{color:#f8dfb2!important}
+.legal-header .winter-pine{z-index:1!important}
+.legal-header > .eyebrow,.legal-header > h1,.legal-header > p{position:relative!important;z-index:3!important}
+.winter-feature{display:inline-flex;align-items:center;gap:8px;margin:17px 0 0;padding:9px 14px;border:1px solid rgba(241,223,174,.4);border-radius:100px;background:rgba(252,248,225,.13);color:#fff1ce;font-size:12px;font-weight:800;letter-spacing:.035em}
+.hero-copy .winter-feature{background:#fffaf0;border:1px solid #d5bc8d;color:#845235;box-shadow:0 5px 16px #2b482b10}
+.hero-inner .winter-snowflakes span{color:#3b664d!important;filter:none;opacity:.25}
+.hero-inner .winter-snowflakes span:nth-child(1){top:10%;left:44%;right:auto;font-size:50px}
+.hero-inner .winter-snowflakes span:nth-child(2){top:66%;left:32%;right:auto;font-size:28px}
+.hero-inner .winter-snowflakes span:nth-child(3){bottom:7%;left:4%;right:auto;font-size:37px}
+.hero-copy{z-index:4}
+@media(max-width:640px){
+ .legal-header .winter-snowflakes span:nth-child(1){font-size:39px;top:7%;right:7%;opacity:.6}
+ .legal-header .winter-snowflakes span:nth-child(2){font-size:22px;right:4%;top:55%;opacity:.42}
+ .legal-header .winter-snowflakes span:nth-child(3){font-size:23px;right:9%;bottom:10%;opacity:.35}
+ .legal-header .winter-snowflakes span:nth-child(4),.legal-header .winter-snowflakes span:nth-child(5){display:none}
+ .legal-header > h1{max-width:95%;font-size:clamp(32px,8vw,46px)}
+ .winter-feature{font-size:11px;padding:8px 11px}
+ .hero-inner .winter-snowflakes span:nth-child(1){top:9%;left:86%;font-size:24px}
+}
+
 </style>
 </head>
 <body>
 <div class="winter-strip" aria-hidden="true"><span>✦</span> Зимний уют · Столовая №1 <span>❄</span></div>
 <header class="top"><div class="wrap nav"><a class="brand" href="index.html"><span class="mark">№1</span>Столовая №1</a><nav aria-label="Навигация"><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a></nav><details class="mobile-menu"><summary aria-label="Открыть навигацию сайта">☰ Меню</summary><div class="mobile-menu-panel" role="navigation" aria-label="Мобильное меню"><a href="index.html">Главная</a><a href="index.html#menu">Меню</a><a href="index.html#photos">Фотографии</a><a href="index.html#contacts">Контакты</a><a href="privacy.html" aria-current="page">Политика конфиденциальности</a></div></details><a class="btn" href="index.html">На главную</a></div></header>
-<main class="wrap"><div class="legal-wrap"><a class="legal-back" href="index.html">← Вернуться на сайт</a><div class="legal-header"><svg class="winter-pine" viewBox="0 0 190 120" aria-hidden="true" focusable="false"><path d="M10 12Q58 47 176 98" fill="none" stroke="#c6a47b" stroke-width="3" stroke-linecap="round"/><g stroke="#bfd3be" stroke-width="3" stroke-linecap="round"><path d="M42 34L22 15M42 34L26 48M63 47L47 20M63 47L51 70M84 60L69 31M84 60L81 84M106 70L99 41M106 70L111 95M130 80L128 56M130 80L143 102M150 87L151 67M150 87L169 106"/></g><g fill="#cc6a55"><circle cx="64" cy="48" r="5"/><circle cx="72" cy="43" r="5"/><circle cx="69" cy="55" r="4"/></g><g fill="#ead7ad"><circle cx="134" cy="79" r="4"/><circle cx="140" cy="87" r="3"/></g></svg><span class="eyebrow" style="color:#f5d6a8">Документы сайта · Зимняя версия</span><h1 style="color:#fffaf0; text-shadow:0 2px 6px rgba(0,0,0,.16)">Политика конфиденциальности</h1><p style="color:#eaf1e7;opacity:1">Информация об обработке персональных данных и использовании файлов cookies на сайте столовой №1 в Новомосковске.</p></div>
+<main class="wrap"><div class="legal-wrap"><a class="legal-back" href="index.html">← Вернуться на сайт</a><div class="legal-header"><div class="winter-snowflakes" aria-hidden="true"><span>❄</span><span>❆</span><span>❅</span><span>✧</span><span>❄</span></div><svg class="winter-pine" viewBox="0 0 190 120" aria-hidden="true" focusable="false"><path d="M10 12Q58 47 176 98" fill="none" stroke="#c6a47b" stroke-width="3" stroke-linecap="round"/><g stroke="#bfd3be" stroke-width="3" stroke-linecap="round"><path d="M42 34L22 15M42 34L26 48M63 47L47 20M63 47L51 70M84 60L69 31M84 60L81 84M106 70L99 41M106 70L111 95M130 80L128 56M130 80L143 102M150 87L151 67M150 87L169 106"/></g><g fill="#cc6a55"><circle cx="64" cy="48" r="5"/><circle cx="72" cy="43" r="5"/><circle cx="69" cy="55" r="4"/></g><g fill="#ead7ad"><circle cx="134" cy="79" r="4"/><circle cx="140" cy="87" r="3"/></g></svg><span class="eyebrow" style="color:#f5d6a8">Документы сайта · Зимняя версия</span><h1 style="color:#fffaf0; text-shadow:0 2px 6px rgba(0,0,0,.16)">Политика конфиденциальности</h1><div class="winter-feature" aria-label="Зимнее оформление страницы">❄ &nbsp; Зимнее оформление &nbsp; ❄</div><p style="color:#eaf1e7;opacity:1">Информация об обработке персональных данных и использовании файлов cookies на сайте столовой №1 в Новомосковске.</p></div>
 <article class="legal-article">
 <div class="legal-warning"><strong>Демонстрационная редакция.</strong> Перед публикацией владелец сайта должен указать сведения об операторе, проверить используемый хостинг, фактическую обработку данных и утвердить текст политики. Поля в квадратных скобках не должны оставаться на опубликованном сайте.</div>
 <section><h2>1. Общие положения</h2><p>Настоящая политика описывает порядок обработки персональных данных посетителей сайта «Столовая №1» (далее — Сайт). Документ подготовлен с учётом Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных».</p><p>Оператор персональных данных: <span class="placeholder">[полное наименование ООО / Ф. И. О. ИП или иного оператора]</span>. Адрес оператора: <span class="placeholder">[юридический/почтовый адрес]</span>. Контакт для обращений по персональным данным: <span class="placeholder">[адрес электронной почты]</span>.</p></section>
