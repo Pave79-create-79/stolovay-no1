@@ -1,0 +1,5 @@
+# Project-site robots note: standard crawlers read robots.txt at domain root.
+# For a custom domain, move this file to its root and update the sitemap URL.
+User-agent: *
+Allow: /
+Sitemap: https://pave79-create-79.github.io/stolovay-no1/sitemap.xml
