@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Столовая №1">
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#204732"/>
+  <path d="M12 19h40" stroke="#d3b376" stroke-width="2" opacity=".8"/>
+  <text x="32" y="43" fill="#fff9e8" font-family="Georgia,serif" text-anchor="middle" font-weight="bold" font-size="29">№1</text>
+</svg>
