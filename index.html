@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Столовая №1 — меню, адреса и контакты</title>
-  <meta name="description" content="Столовая №1 в Тульской области: Венёв, Донской, Новомосковск и Тула. Меню, адреса, графики работы и контакты.">
+  <meta name="description" content="Столовая №1 в Тульской области: Венёв, Донской, Новомосковск и два адреса в Туле. Меню, адреса, графики работы и контакты.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://stolovaya1to.ru/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -23,26 +23,85 @@
   <meta property="og:url" content="https://stolovaya1to.ru/">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
-  "@type": "FoodEstablishment",
-  "@id": "https://stolovaya1to.ru/#cafeteria",
-  "url": "https://stolovaya1to.ru/",
-  "name": "Столовая №1",
-  "description": "Столовая №1 в Новомосковске, Московская улица, 25А. Информация о заведении, адрес, контакты и меню с фотографиями.",
-  "telephone": "+7-958-663-40-86",
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "RU",
-    "addressRegion": "Тульская область",
-    "addressLocality": "Новомосковск",
-    "streetAddress": "Московская улица, 25А"
-  },
-  "hasMap": "https://yandex.ru/maps/org/stolovaya_1/14458929433/",
-  "inLanguage": "ru-RU",
-  "servesCuisine": "Домашняя кухня",
-  "openingHours": "Mo-Su 09:00-19:30",
-  "sameAs": "https://yandex.ru/maps/org/stolovaya_1/14458929433/",
-  "mainEntityOfPage": "https://stolovaya1to.ru/",
-  "areaServed": {"@type": "City", "name": "Новомосковск"}
+  "@graph": [
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://stolovaya1to.ru/#venev",
+      "name": "Столовая №1",
+      "url": "https://stolovaya1to.ru/#venev",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU",
+        "addressRegion": "Тульская область",
+        "addressLocality": "Венёв",
+        "streetAddress": "ул. Льва Толстого, 3"
+      },
+      "openingHours": "Mo-Su 09:00-19:00",
+      "hasMap": "https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%92%D0%B5%D0%BD%D1%91%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C%203"
+    },
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://stolovaya1to.ru/#donskoy",
+      "name": "Столовая №1",
+      "url": "https://stolovaya1to.ru/#donskoy",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU",
+        "addressRegion": "Тульская область",
+        "addressLocality": "Донской",
+        "streetAddress": "ул. Октябрьская, 105"
+      },
+      "openingHours": "Mo-Sa 09:00-19:00",
+      "hasMap": "https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%94%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%2C%20%D1%83%D0%BB.%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%20105"
+    },
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://stolovaya1to.ru/#novomoskovsk",
+      "name": "Столовая №1",
+      "url": "https://stolovaya1to.ru/#novomoskovsk",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU",
+        "addressRegion": "Тульская область",
+        "addressLocality": "Новомосковск",
+        "streetAddress": "ул. Московская, 25А"
+      },
+      "openingHours": "Mo-Su 09:00-19:30",
+      "hasMap": "https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2025%D0%90",
+      "telephone": "+7-958-663-40-86",
+      "sameAs": "https://yandex.ru/maps/org/stolovaya_1/14458929433/"
+    },
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://stolovaya1to.ru/#tula-venevskoe",
+      "name": "Столовая №1",
+      "url": "https://stolovaya1to.ru/#tula-venevskoe",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU",
+        "addressRegion": "Тульская область",
+        "addressLocality": "Тула",
+        "streetAddress": "Венёвское шоссе, 54"
+      },
+      "openingHours": "Mo-Su 09:00-20:00",
+      "hasMap": "https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%92%D0%B5%D0%BD%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%2054"
+    },
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://stolovaya1to.ru/#tula-lenina",
+      "name": "Столовая №1",
+      "url": "https://stolovaya1to.ru/#tula-lenina",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "RU",
+        "addressRegion": "Тульская область",
+        "addressLocality": "Тула",
+        "streetAddress": "проспект Ленина, 14"
+      },
+      "openingHours": "Mo-Su 08:00-20:00",
+      "hasMap": "https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%2014"
+    }
+  ]
 }</script>
   <style>/* Столовая №1 — тёплый, спокойный дизайн для общепита */
 :root{--paper:#fbf8f1;--cream:#f2eadc;--pale:#e6e9db;--white:#fffefa;--ink:#1d3029;--green:#234734;--deep:#193b2c;--muted:#687169;--line:#e6dfd0;--accent:#bb613f;--accent-dark:#99472c;--shadow:0 20px 55px rgba(48,50,31,.08)}
@@ -475,7 +534,7 @@ html:has(dialog[open]){overflow:hidden}
  <div class="hero-bar"><button type="button" id="featured-name">Стейк форели</button>
  <button class="round" id="hero-prev" type="button" aria-label="Предыдущее блюдо">←</button><button class="round" id="hero-next" type="button" aria-label="Следующее блюдо">→</button></div>
 </div></div></section>
-<div class="facts"><div class="fact"><b>Каждый день</b><span>09:00–19:30*</span></div><div class="fact"><b>Большой выбор</b><span>Горячее, салаты, десерты</span></div><div class="fact"><b><a href="https://yandex.ru/maps/org/stolovaya_1/14458929433/" target="_blank" rel="noopener">Как добраться ↗</a></b><span>Московская улица, 25А</span></div></div><section id="menu" aria-labelledby="menu-title">
+<div class="facts"><div class="fact"><b>Графики работы</b><span><a href="#contacts">По каждому адресу</a></span></div><div class="fact"><b>Большой выбор</b><span>Горячее, салаты, десерты</span></div><div class="fact"><b><a href="#contacts">Как добраться ↗</a></b><span>5 адресов в Тульской области</span></div></div><section id="menu" aria-labelledby="menu-title">
   <div class="section-head">
     <div><span class="eyebrow">Что на обед</span><h2 id="menu-title">Меню столовой</h2></div>
     <p>Меню меняется. Узнать, что сегодня на раздаче и сколько стоит порция, можно по телефону <a href="tel:+79586634086">+7 (958) 663-40-86</a>.</p>
@@ -501,7 +560,7 @@ html:has(dialog[open]){overflow:hidden}
  <div class="action-row"><button type="button" class="btn" id="add">Вписать в заявку</button><a class="btn secondary" href="tel:+79586634086">Позвонить</a></div>
  </div>
 </dialog>
-<section class="order-section" id="order" aria-labelledby="order-title"><div class="order-panel"><div class="order-intro"><span class="eyebrow">Заявка на заказ</span><h2 id="order-title">Хотите заказать еду?</h2><p>Откройте MAX и найдите администратора по номеру +7 (953) 442-64-22. Затем заполните и скопируйте заявку, вернитесь в MAX и отправьте сообщение.</p><div class="order-hint"><a href="tel:+79586634086">Позвонить в столовую · +7 (958) 663-40-86</a></div></div><form method="post" id="order-form" class="order-form"><label for="order-name">Ваше имя <span aria-hidden="true">*</span></label><input id="order-name" name="name" required autocomplete="name" maxlength="80" placeholder="Как к вам обращаться"><label for="order-phone">Номер телефона <span aria-hidden="true">*</span></label><input id="order-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" maxlength="25" pattern="[+0-9\(\)\s\-]{10,25}" title="Введите телефон, например +7 999 123-45-67" placeholder="+7 999 123-45-67"><label for="order-details">Что хотите заказать? <span aria-hidden="true">*</span></label><textarea id="order-details" name="details" required rows="4" minlength="3" maxlength="1500" placeholder="Например, две порции плова и один салат «Цезарь»"></textarea><p>Данные остаются в вашем браузере до самостоятельной отправки в MAX. <a href="privacy.html">Политика обработки данных</a>.</p><button class="btn" type="submit" disabled>Скопировать заявку</button><a href="https://web.max.ru/" target="_blank" rel="noopener noreferrer">Открыть MAX</a><p>Найдите администратора в MAX по номеру <strong>+7 (953) 442-64-22</strong>.</p><button type="button" class="btn secondary" id="copy-max-number">Скопировать номер администратора</button><textarea id="copy-fallback" readonly hidden aria-label="Готовая заявка для ручного копирования"></textarea><p id="order-status" class="order-status" role="status" aria-live="polite">Заявка не отправляется автоматически. Скопируйте её после поиска контакта в MAX, затем вставьте и отправьте.</p></form></div></section><section class="contacts" id="contacts"><div class="section-head"><div><span class="eyebrow">Ждём вас</span><h2>Наши адреса</h2></div></div><div class="branch-grid"><article class="branch-card"><h3>Венёв</h3><p>ул. Льва Толстого, 3</p><small>Ежедневно</small><strong>09:00–19:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%92%D0%B5%D0%BD%D1%91%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C%203">Построить маршрут ↗</a></article><article class="branch-card"><h3>Донской</h3><p>ул. Октябрьская, 105</p><small>Пн–Сб, воскресенье — выходной</small><strong>09:00–19:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%94%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%2C%20%D1%83%D0%BB.%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%20105">Построить маршрут ↗</a></article><article class="branch-card"><h3>Новомосковск</h3><p>ул. Московская, 25А</p><small>Ежедневно</small><strong>09:00–19:30</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2025%D0%90">Построить маршрут ↗</a></article><article class="branch-card"><h3>Тула</h3><p>Венёвское шоссе, 54</p><small>Ежедневно</small><strong>09:00–20:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%92%D0%B5%D0%BD%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%2054">Построить маршрут ↗</a></article><article class="branch-card"><h3>Тула</h3><p>проспект Ленина, 14</p><small>Ежедневно</small><strong>08:00–20:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%2014">Построить маршрут ↗</a></article></div><p>Телефон: <a href="tel:+79586634086">+7 (958) 663-40-86</a></p><p class="note">Графики по данным Яндекс Карт. В праздничные дни уточняйте время работы.</p></section></main><footer><div class="wrap foot"><span>© Столовая №1</span><div><a href="privacy.html">Политика конфиденциальности</a></div></div><div class="wrap" style="padding:12px 0;font-size:13px;line-height:1.6"><strong>Реквизиты владельца</strong><br>ИП Насруллоева Оксана Васильевна, ИНН 770872901617, ОГРНИП 322710000074335<br>Юридический адрес: 301320, Тульская область, Венёвский район, сл. Коломенская, ул. Советская, д. 86<br>Адреса заведений: Венёв, ул. Льва Толстого, 3; Донской, ул. Октябрьская, 105; Новомосковск, ул. Московская, 25А; Тула, Венёвское шоссе, 54; Тула, проспект Ленина, 14<br>Контакты ИП: <a href="tel:+79261484337">+7 (926) 148-43-37</a> · <a href="mailto:edavenev@mail.ru">edavenev@mail.ru</a></div></footer><script>
+<section class="order-section" id="order" aria-labelledby="order-title"><div class="order-panel"><div class="order-intro"><span class="eyebrow">Заявка на заказ</span><h2 id="order-title">Хотите заказать еду?</h2><p>Откройте MAX и найдите администратора по номеру +7 (953) 442-64-22. Затем заполните и скопируйте заявку, вернитесь в MAX и отправьте сообщение.</p><div class="order-hint"><a href="tel:+79586634086">Позвонить в столовую · +7 (958) 663-40-86</a></div></div><form method="post" id="order-form" class="order-form"><label for="order-name">Ваше имя <span aria-hidden="true">*</span></label><input id="order-name" name="name" required autocomplete="name" maxlength="80" placeholder="Как к вам обращаться"><label for="order-phone">Номер телефона <span aria-hidden="true">*</span></label><input id="order-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" maxlength="25" pattern="[+0-9\(\)\s\-]{10,25}" title="Введите телефон, например +7 999 123-45-67" placeholder="+7 999 123-45-67"><label for="order-details">Что хотите заказать? <span aria-hidden="true">*</span></label><textarea id="order-details" name="details" required rows="4" minlength="3" maxlength="1500" placeholder="Например, две порции плова и один салат «Цезарь»"></textarea><p>Данные остаются в вашем браузере до самостоятельной отправки в MAX. <a href="privacy.html">Политика обработки данных</a>.</p><button class="btn" type="submit" disabled>Скопировать заявку</button><a href="https://web.max.ru/" target="_blank" rel="noopener noreferrer">Открыть MAX</a><p>Найдите администратора в MAX по номеру <strong>+7 (953) 442-64-22</strong>.</p><button type="button" class="btn secondary" id="copy-max-number">Скопировать номер администратора</button><textarea id="copy-fallback" readonly hidden aria-label="Готовая заявка для ручного копирования"></textarea><p id="order-status" class="order-status" role="status" aria-live="polite">Заявка не отправляется автоматически. Скопируйте её после поиска контакта в MAX, затем вставьте и отправьте.</p></form></div></section><section class="contacts" id="contacts"><div class="section-head"><div><span class="eyebrow">Ждём вас</span><h2>Наши адреса</h2></div></div><div class="branch-grid"><article class="branch-card" id="venev"><h3>Венёв</h3><p>ул. Льва Толстого, 3</p><small>Ежедневно</small><strong>09:00–19:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%92%D0%B5%D0%BD%D1%91%D0%B2%2C%20%D1%83%D0%BB.%20%D0%9B%D1%8C%D0%B2%D0%B0%20%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B3%D0%BE%2C%203">Построить маршрут ↗</a></article><article class="branch-card" id="donskoy"><h3>Донской</h3><p>ул. Октябрьская, 105</p><small>Пн–Сб, воскресенье — выходной</small><strong>09:00–19:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%94%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%2C%20%D1%83%D0%BB.%20%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%2C%20105">Построить маршрут ↗</a></article><article class="branch-card" id="novomoskovsk"><h3>Новомосковск</h3><p>ул. Московская, 25А</p><small>Ежедневно</small><strong>09:00–19:30</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9C%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F%2C%2025%D0%90">Построить маршрут ↗</a></article><article class="branch-card" id="tula-venevskoe"><h3>Тула</h3><p>Венёвское шоссе, 54</p><small>Ежедневно</small><strong>09:00–20:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%92%D0%B5%D0%BD%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%2054">Построить маршрут ↗</a></article><article class="branch-card" id="tula-lenina"><h3>Тула</h3><p>проспект Ленина, 14</p><small>Ежедневно</small><strong>08:00–20:00</strong><a class="btn secondary" target="_blank" rel="noopener" href="https://yandex.ru/maps/?text=%D0%A2%D1%83%D0%BB%D0%B0%2C%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%2014">Построить маршрут ↗</a></article></div><p>Телефон: <a href="tel:+79586634086">+7 (958) 663-40-86</a></p><p class="note">Графики по данным Яндекс Карт. В праздничные дни уточняйте время работы.</p></section></main><footer><div class="wrap foot"><span>© Столовая №1</span><div><a href="privacy.html">Политика конфиденциальности</a></div></div><div class="wrap" style="padding:12px 0;font-size:13px;line-height:1.6"><strong>Реквизиты владельца</strong><br>ИП Насруллоева Оксана Васильевна, ИНН 770872901617, ОГРНИП 322710000074335<br>Юридический адрес: 301320, Тульская область, Венёвский район, сл. Коломенская, ул. Советская, д. 86<br>Адреса заведений: Венёв, ул. Льва Толстого, 3; Донской, ул. Октябрьская, 105; Новомосковск, ул. Московская, 25А; Тула, Венёвское шоссе, 54; Тула, проспект Ленина, 14<br>Контакты ИП: <a href="tel:+79261484337">+7 (926) 148-43-37</a> · <a href="mailto:edavenev@mail.ru">edavenev@mail.ru</a></div></footer><script>
 (() => {
  const byId = id => document.getElementById(id);
  const dishes = [
